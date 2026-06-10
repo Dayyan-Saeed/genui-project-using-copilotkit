@@ -1,0 +1,30 @@
+{
+  "name": "copilotkit-genui-sales",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "python:dev": "cd python-api && .\\.venv\\Scripts\\python.exe -m uvicorn app.main:app --reload --port 8000"
+  },
+  "dependencies": {
+    "@ai-sdk/google": "latest",
+    "@copilotkit/react-core": "latest",
+    "@copilotkit/runtime": "latest",
+    "next": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "zod": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "eslint": "latest",
+    "eslint-config-next": "latest",
+    "typescript": "latest"
+  }
+}
